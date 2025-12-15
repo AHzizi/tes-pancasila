@@ -5,7 +5,7 @@ import { useQuiz } from '../contexts/QuizContext';
 export const Timer: React.FC = () => {
   const { quizState, updateTimer, submitQuiz } = useQuiz();
 
-  const QUIZ_DURATION = 45 * 60 * 1000; // 45 menit
+  const QUIZ_DURATION = 90 * 60 * 1000; // 45 menit
 
   const formatTime = useCallback((timeInMs: number) => {
     const totalSeconds = Math.max(0, Math.floor(timeInMs / 1000));
